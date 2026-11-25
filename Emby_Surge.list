@@ -1,0 +1,11 @@
+# Emby Surge ruleset
+# Converted from Emby.list (Quantumult X)
+DOMAIN-SUFFIX,cdn2.jiedaibao.gs
+DOMAIN-SUFFIX,stream-gd-1.daobi.xyz
+DOMAIN-SUFFIX,dqx99999.shop
+DOMAIN-SUFFIX,std.cn2gias.uk
+DOMAIN,api.pvzhe.com
+DOMAIN,api.country.is
+DOMAIN,www.lilyemby.com
+DOMAIN,stream.lilyemby.app
+DOMAIN-KEYWORD,-stream.lilyemby.app
