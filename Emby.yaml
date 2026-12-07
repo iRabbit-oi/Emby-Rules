@@ -8,3 +8,5 @@ payload:
   - 'DOMAIN,www.lilyemby.com'
   - 'DOMAIN,stream.lilyemby.app'
   - 'DOMAIN-REGEX,^[a-z0-9-]+-stream[.]lilyemby[.]app$'
+  - 'DOMAIN-SUFFIX,admin.qyys.org'
+  - 'DOMAIN-SUFFIX,emby.0251107.xyz'
