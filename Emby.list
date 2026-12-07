@@ -7,3 +7,5 @@ host,api.country.is,Emby_Proxy
 host,www.lilyemby.com,Emby_Proxy
 host,stream.lilyemby.app,Emby_Proxy
 host-keyword,-stream.lilyemby.app,Emby_Proxy
+host-suffix,admin.qyys.org,Emby_Proxy
+host-suffix,emby.0251107.xyz,Emby_Proxy
