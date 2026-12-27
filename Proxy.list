@@ -1,0 +1,2 @@
+# Quantumult X 自定义代理。首条为占位规则，添加域名时请同步更新 Proxy.yaml。
+host,proxy.invalid,proxy

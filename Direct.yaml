@@ -1,0 +1,3 @@
+# OpenClash 自定义直连（classical）。首条为占位规则，添加域名时请同步更新 Direct.list。
+payload:
+  - 'DOMAIN,direct.invalid'
