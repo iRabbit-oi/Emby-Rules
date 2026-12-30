@@ -1,0 +1,95 @@
+name: Build Web3 icon galleries
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/web3-icons.yml']
+permissions:
+  contents: write
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render local icon files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          npm install --ignore-scripts --no-audit --no-fund @resvg/resvg-js@2.6.2
+          curl -fsSL https://registry.npmjs.org/@web3icons/core/-/core-4.1.1.tgz -o icons.tgz
+          test "$(openssl dgst -sha512 -binary icons.tgz | openssl base64 -A)" = "eRx/V+E/sKk18hMhHiHDpP10F8RtXxMwAHtWp6nke3s25R5usqCPAj7RTEDshr1aHGmqiXqvjhKxkzQlI5zhyQ=="
+          tar xf icons.tgz
+          cat > LICENSE <<'LICENSE_END'
+          MIT License
+          
+          Copyright (c) 2024 0xa3k5
+          
+          Permission is hereby granted, free of charge, to any person obtaining a copy
+          of this software and associated documentation files (the "Software"), to deal
+          in the Software without restriction, including without limitation the rights
+          to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+          copies of the Software, and to permit persons to whom the Software is
+          furnished to do so, subject to the following conditions:
+          
+          The above copyright notice and this permission notice shall be included in all
+          copies or substantial portions of the Software.
+          
+          THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+          IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+          FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+          AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+          LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+          OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+          SOFTWARE.
+          LICENSE_END
+          cat > build.cjs <<'NODE_END'
+          const fs=require("node:fs"),{Resvg}=require("@resvg/resvg-js");
+          const base="https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/";
+          const groups={exchanges:"交易所",wallets:"钱包",tokens:"加密货币",networks:"公链"};
+          const first="binance okx bybit bitget kraken coinbase gate-io kucoin uniswap metamask trust token-pocket imtoken phantom wallet-connect rabby BTC ETH USDT USDC BNB SOL TRX TON SUI APT XRP DOGE tron ethereum solana binance-smart-chain bitcoin ton sui aptos".split(" ");
+          const alias={binance:"币安",okx:"欧易",metamask:"小狐狸","token-pocket":"TP","binance-smart-chain":"BSC",tron:"波场",bitcoin:"比特币",ethereum:"以太坊",BTC:"比特币",ETH:"以太坊",USDT:"泰达币"};
+          let all=[],doc="# Web3 · Quantumult X 彩色图标\n\n长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。\n\n";
+          function save(k,name,icons){
+           fs.writeFileSync("Web3/"+k+".json",JSON.stringify({name:"Web3 · "+name,icons},null,2)+"\n");
+           doc+="- ["+name+"（"+icons.length+"）]("+base+k+".json)\n";
+           console.log(k,icons.length);
+          }
+          for(const [k,label] of Object.entries(groups)){
+           const root="package/dist/svgs/"+k+"/",dir="Web3/"+k;
+           fs.mkdirSync(dir,{recursive:true});
+           const ids=[...new Set(["background","branded","mono"].flatMap(v=>fs.readdirSync(root+v).filter(s=>s.endsWith(".svg.js")).map(s=>s.slice(0,-7))))];
+           const rank=id=>first.includes(id)?first.indexOf(id):100;
+           ids.sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b,"en"));
+           let icons=[];
+           for(const id of ids){
+            if(!/^[a-zA-Z0-9_-]+$/.test(id))throw Error(id);
+            let png;
+            for(const v of ["background","branded","mono"]){
+             const path=root+v+"/"+id+".svg.js";
+             if(!fs.existsSync(path))continue;
+             const svg=fs.readFileSync(path,"utf8").match(/<svg[\s\S]*?<\/svg>/)?.[0];
+             if(!svg)continue;
+             const pic=new Resvg(svg,{font:{loadSystemFonts:false},fitTo:{mode:"width",value:108}}).render();
+             if(pic.width!==108||pic.height!==108||!pic.pixels.some((x,i)=>i%4===3&&x>0))continue;
+             png=pic.asPng();break;
+            }
+            if(!png)throw Error(id);
+            fs.writeFileSync(dir+"/"+id+".png",png);
+            icons.push({name:id+(alias[id]?" "+alias[id]:"")+" "+label+".png",url:base+k+"/"+id+".png"});
+           }
+           save(k,label,icons);all.push(...icons);
+          }
+          save("all","全部",all);
+          fs.writeFileSync("Web3/README.md",doc+"\n图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，优先使用品牌背景版。商标属于各自权利人。\n\n"+fs.readFileSync("LICENSE","utf8")+"\n");
+          NODE_END
+          node build.cjs
+          mkdir -p "$GITHUB_WORKSPACE/Web3"
+          cp -r Web3/. "$GITHUB_WORKSPACE/Web3/"
+      - name: Publish galleries
+        run: |
+          git add -- Web3/
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Web3 PNG icons and Quantumult X galleries'
+          git push origin HEAD:main
