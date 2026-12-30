@@ -45,79 +45,150 @@ jobs:
           SOFTWARE.
           LICENSE_END
           cat > build.cjs <<'NODE_END'
-          const fs=require("node:fs"),{Resvg}=require("@resvg/resvg-js");
-          const base="https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/";
-          // Keep the original mark centered and clip only its badge to a circle.
-          const iconBase=base.replace("/main/","/refs/heads/main/");
-          function renderBadge(svg,variant){
-           const inner=svg.slice(svg.indexOf(">")+1,svg.lastIndexOf("</svg>"));
-           const body=variant==="background"?inner:
-             '<g transform="translate(1.68 1.68) scale(.86)">'+inner+'</g>';
-           const badge='<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24" fill="none">'+
-             '<defs><clipPath id="qxRoundBadge"><circle cx="12" cy="12" r="12"/></clipPath></defs>'+
-             '<g clip-path="url(#qxRoundBadge)"><rect width="24" height="24" fill="#253450"/>'+body+'</g></svg>';
-           const pic=new Resvg(badge,{font:{loadSystemFonts:false},fitTo:{mode:"width",value:108}}).render();
-           const pixels=pic.pixels;
-           if(pic.width!==108||pic.height!==108||[0,107,11556,11663].some(i=>pixels[4*i+3]!==0))
-             throw Error("Expected a 108 px badge with transparent corners");
-           return pic;
+          const fs=require('fs'),{Resvg}=require('@resvg/resvg-js')
+          function render(svg,w){
+           return new Resvg(svg,{font:{loadSystemFonts:false},fitTo:{mode:"width",value:w}}).render();
           }
-          function largeBinanceMark(root){
-           // The branded mark spans 18 units. A centered 20-unit viewport leaves 5% on each side.
-           const source=fs.readFileSync(root+"branded/binance.svg.js","utf8");
-           const svg=source.match(/<svg[\s\S]*?<\/svg>/)[0].replace('viewBox="0 0 24 24"','viewBox="2 2 20 20"');
-           const pic=new Resvg(svg,{font:{loadSystemFonts:false},fitTo:{mode:"width",value:108}}).render();
-           const px=pic.pixels;
-           if(pic.width!==108||pic.height!==108||px[3]||px[4*(54*108+54)+3]!==255)
-             throw Error("Invalid Binance mark");
+          function source(k,id,variant){
+           const file="package/dist/svgs/"+k+"/"+variant+"/"+id+".svg.js";
+           if(!fs.existsSync(file))return null;
+           const svg=fs.readFileSync(file,"utf8").match(/<svg[\s\S]*?<\/svg>/)?.[0];
+           if(!svg||!svg.includes('viewBox="0 0 24 24"'))throw Error(file);
+           return svg;
+          }
+          function measure(svg){
+           const n=240,p=render(svg,n).pixels;
+           let l=n,t=n,r=-1,b=-1,count=0,dark=0,sum=0,peak=0;
+           for(let y=0,i=0;y<n;y++)for(let x=0;x<n;x++,i+=4){
+            if(p[i+3]<10)continue;
+            l=Math.min(l,x);t=Math.min(t,y);r=Math.max(r,x);b=Math.max(b,y);
+            const red=p[i],green=p[i+1],blue=p[i+2];
+            const high=Math.max(red,green,blue);
+            const lum=0.299*red+0.587*green+0.114*blue;
+            if(high<70)dark++;
+            sum+=lum;peak=Math.max(peak,high);count++;
+           }
+           if(!count)throw Error("Empty source");
+           const cx=(l+r+1)/2,cy=(t+b+1)/2;
+           let radius2=0;
+           for(let y=t;y<=b;y++)for(let x=l;x<=r;x++){
+            if(p[(n*y+x)*4+3]<10)continue;
+            const dx=Math.abs(x+.5-cx)+.5,dy=Math.abs(y+.5-cy)+.5;
+            radius2=Math.max(radius2,dx*dx+dy*dy);
+           }
+           return {cx:cx/10,cy:cy/10,span:Math.max(r-l+1,b-t+1)/10,radius:Math.sqrt(radius2)/10,
+            dark:dark/count,avg:sum/count,peak};
+          }
+          // The pinned collection includes a few branded SVGs with a square tile.
+          function mark(k,id){
+           let svg=source(k,id,'branded')||source(k,id,'mono');
+           if(k==='networks'&&id==='tempo')return svg.replace('M21 21H3V3h18z','').replace('fill="#000"','fill="#fff"');
+           if(k==='wallets'&&id==='wallet-3')return svg.replace('<path fill="#6286FF" d="M21 3H3v18h18z"/>','').replace('fill="#fff"','fill="#6286FF"');
+           if(k!=='tokens')return svg;
+           if(id==='DBI')return svg.replace(/<path fill="#FFC0C9" fill-rule="evenodd" d="M21 3H3v18h18z[^"]+"\/>/,'');
+           if(!['ALCX','LAKE','LINDA','MTVT','NAKA','PEPE','POOH','PROS','USN'].includes(id))return svg;
+           svg=svg.replace(/<path fill="[^"]+" d="(?:M21 3H3v18h18z|M3 3h18v18H3z)"\/>/g,'');
+           if(id==='PROS')svg=svg.replace('<path fill="#5901F6" d="M21 3 3 21V3z"/>','');
+           if(id==='USN')svg=svg.replace('<path fill="#000" d="M21 12a9 9 0 1 0-18 0 9 9 0 0 0 18 0"/>','');
+           if(id==='MTVT')svg=svg.replace('<path fill="url(#tbMTVT__b)" d="M3 14.25h18V21H3z"/>','');
+           if(id==='PEPE'){
+            const shape=svg.match(/d="(M9\.916 7\.178[^z]+z)/)[1];
+            const outline="M13.925 15.811a"+shape.slice(shape.indexOf(".84.84 0 0 1-.2.624"),shape.indexOf("-2.449 0-3.908"))+"z";
+            svg=svg.replace('><path','><path fill="#4F9843" d="'+outline+'"/><path');
+           }
+           return svg;
+          }
+          // Use the original colored mark unless it would disappear on a dark surface.
+          function darkMode(svg,s,k,id){
+           if(s.peak<70 && s.dark>.96){
+            const mono=source(k,id,'mono');
+            if(mono && measure(mono).avg>=140)return mono;
+           }
+           if(s.avg>=92 && s.dark<.30)return svg;
+           // Lift the darkest tones without changing light areas or turning dark details white.
+           const floor=Math.min(118,Math.max(s.dark>.30?62:0,(112-s.avg)*1.6));
+           return svg.replace(/(fill|stroke|stop-color)="#([a-f0-9]{6}|[a-f0-9]{3})"/gi,(raw,attr,hex)=>{
+            if(hex.length===3)hex=hex.split('').map(c=>c+c).join('');
+            const rgb=hex.match(/../g).map(c=>parseInt(c,16));
+            const y=.299*rgb[0]+.587*rgb[1]+.114*rgb[2];
+            if(y>=145)return raw;
+            const lift=floor*(1-y/145)/255;
+            const color=rgb.map(c=>Math.round(c+(255-c)*lift).toString(16).padStart(2,'0')).join('');
+            return attr+'="#'+color+'"';
+           });
+          }
+          function draw(svg,m,black){
+           // Fit the visible ink, not the original SVG viewport. Keep all four corners of
+           // rectangular marks inside the circular backdrop by bounding their radius.
+           const scale=Math.min(99/m.span,black?50.5/m.radius:Infinity);
+           const inner=svg.slice(svg.indexOf('>')+1,svg.lastIndexOf('</svg>'));
+           const body='<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="108" viewBox="0 0 108 108" fill="none">'+
+             (black?'<circle cx="54" cy="54" r="54" fill="#000"/>':'')+
+             '<g transform="translate(54 54) scale('+scale+') translate('+(-m.cx)+' '+(-m.cy)+')">'+inner+'</g></svg>';
+           const pic=render(body,108),px=pic.pixels;
+           let min=108,max=0,top=108,bot=0,light=0;
+           for(let i=0;i<px.length;i+=4){
+            if(px[i+3]<15)continue;
+            if(Math.max(px[i],px[i+1],px[i+2])>80)light++;
+            const x=i/4%108,y=Math.floor(i/432);
+            min=Math.min(min,x);max=Math.max(max,x);top=Math.min(top,y);bot=Math.max(bot,y);
+           }
+           const span=Math.max(max-min,bot-top)+1;
+           if(pic.width!==108||pic.height!==108||[0,107,11556,11663].some(i=>px[4*i+3]!==0)
+               ||(!black&&(span<96||span>102||Math.abs(min+max-107)>3||Math.abs(top+bot-107)>3))
+               ||(black&&span!==108)||light<5)throw Error(JSON.stringify({black,span,min,max,top,bot,light}));
            return pic.asPng();
           }
+          const base="https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/";
+          const iconBase=base.replace("/main/","/refs/heads/main/");
           const groups={exchanges:"交易所",wallets:"钱包",tokens:"加密货币",networks:"公链"};
           const first="binance okx bybit bitget kraken coinbase gate-io kucoin uniswap metamask trust token-pocket imtoken phantom wallet-connect rabby BTC ETH USDT USDC BNB SOL TRX TON SUI APT XRP DOGE tron ethereum solana binance-smart-chain bitcoin ton sui aptos".split(" ");
           const alias={binance:"币安",okx:"欧易",metamask:"小狐狸","token-pocket":"TP","binance-smart-chain":"BSC",tron:"波场",bitcoin:"比特币",ethereum:"以太坊",BTC:"比特币",ETH:"以太坊",USDT:"泰达币"};
-          let all=[],doc="# Web3 · Quantumult X 彩色图标\n\n长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。币安提供透明大图标和黑色圆底两个版本。更新图标库后，搜索「币安」即可选择。\n\n";
-          function save(k,name,icons){
-           fs.writeFileSync("Web3/"+k+".json",JSON.stringify({name:"Web3 · "+name,icons},null,2)+"\n");
-           doc+="- ["+name+"（"+icons.length+"）]("+base+k+".json)\n";
-           console.log(k,icons.length);
+          const variants=['large','black'];
+          const styles=['透明','黑色圆底'];
+          const lists=[[],[]];
+          let doc="# Web3 · Quantumult X 大图标\n\n长按自定义策略组 → 图标 → ＋，粘贴下表中所需的订阅链接。原订阅默认使用透明版。更新后，重新选择策略组图标即可。\n\n| 分类 | 数量 | 透明 | 黑色圆底 |\n|---|---:|---|---|\n";
+          function save(key,label,pair){
+           const files=[key+'.json',key==='all'?'black.json':'black-'+key+'.json'];
+           for(const [i,icons] of pair.entries()){
+            const name="Web3 · "+label+(i?" · 黑色圆底":"");
+            const json=JSON.stringify({name,icons},null,2)+"\n";
+            fs.writeFileSync("Web3/"+files[i],json);
+           }
+           doc+="| "+label+" | "+pair[0].length+" | [透明]("+base+files[0]+") | [黑色圆底]("+base+files[1]+") |\n";
+           console.log(key,pair[0].length,pair[1].length);
           }
           for(const [k,label] of Object.entries(groups)){
            const root="package/dist/svgs/"+k+"/",dir="Web3/"+k;
-           fs.mkdirSync(dir,{recursive:true});
            const ids=[...new Set(["background","branded","mono"].flatMap(v=>fs.readdirSync(root+v).filter(s=>s.endsWith(".svg.js")).map(s=>s.slice(0,-7))))];
            const rank=id=>first.includes(id)?first.indexOf(id):100;
            ids.sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b,"en"));
-           let icons=[];
+           for(const folder of [dir,...variants.map(v=>"Web3/"+v+"/"+k)])fs.mkdirSync(folder,{recursive:true});
+           const pair=[[],[]];
            for(const id of ids){
-            if(!/^[a-zA-Z0-9_-]+$/.test(id))throw Error(id);
-            let png;
-            for(const v of ["background","branded","mono"]){
-             const path=root+v+"/"+id+".svg.js";
-             if(!fs.existsSync(path))continue;
-             const svg=fs.readFileSync(path,"utf8").match(/<svg[\s\S]*?<\/svg>/)?.[0];
-             if(!svg)continue;
-             const pic=renderBadge(svg,v);
-             if(pic.width!==108||pic.height!==108||!pic.pixels.some((x,i)=>i%4===3&&x>0))continue;
-             png=pic.asPng();break;
-            }
-            if(!png)throw Error(id);
-            if(k==="exchanges"&&id==="binance"){
-             const large=largeBinanceMark(root);
-             // Keep the old URL useful for existing policies. New filenames avoid reusing cached pictures.
-             fs.writeFileSync(dir+"/binance.png",large);
-             fs.writeFileSync(dir+"/binance-large.png",large);
-             fs.writeFileSync(dir+"/binance-round.png",png);
-             icons.push({name:"binance 币安 透明大图标.png",url:iconBase+"exchanges/binance-large.png"},
-                        {name:"binance 币安 黑色圆底.png",url:iconBase+"exchanges/binance-round.png"});
-             continue;
-            }
-            fs.writeFileSync(dir+"/"+id+".png",png);
-            icons.push({name:id+(alias[id]?" "+alias[id]:"")+" "+label+".png",url:iconBase+k+"/"+id+".png"});
+            try{
+             if(!/^[a-zA-Z0-9_-]+$/.test(id))throw Error("Invalid id");
+             const original=mark(k,id);
+             const bounds=measure(original);
+             const svg=darkMode(original,bounds,k,id);
+             const m=svg===original?bounds:measure(svg);
+             for(const [i,v] of variants.entries()){
+              const bytes=draw(svg,m,i===1);
+              const path=v+"/"+k+"/"+id+".png";
+              fs.writeFileSync("Web3/"+path,bytes);
+              // Keep all previously selected image URLs functional.
+              if(!i)fs.writeFileSync(dir+"/"+id+".png",bytes);
+              if(k==='exchanges'&&id==='binance')fs.writeFileSync(dir+(i?"/binance-round.png":"/binance-large.png"),bytes);
+              const name=id+(alias[id]?" "+alias[id]:"")+" "+label+" "+styles[i]+".png";
+              pair[i].push({name,url:iconBase+path});
+             }
+            }catch(e){throw Error(k+"/"+id+" "+e.message);}
            }
-           save(k,label,icons);all.push(...icons);
+           save(k,label,pair);
+           pair.forEach((icons,i)=>lists[i].push(...icons));
           }
-          save("all","全部",all);
-          fs.writeFileSync("Web3/README.md",doc+"\n图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。\n\n"+fs.readFileSync("LICENSE","utf8")+"\n");
+          save("all","全部",lists);
+          fs.writeFileSync("Web3/README.md",doc+"\n两套图标均为 108 × 108 PNG。透明版按标志的实际范围居中放大，黑色圆底版为边角留出空间。深色标志采用浅色单色版或提高暗部亮度，适合深色界面。\n\n图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1。商标属于各自权利人。\n\n"+fs.readFileSync("LICENSE","utf8")+"\n");
           NODE_END
           node build.cjs
           mkdir -p "$GITHUB_WORKSPACE/Web3"
@@ -126,5 +197,5 @@ jobs:
         run: |
           git add -- Web3/
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish larger transparent Binance icon and retain the round version'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish large transparent and black circle variants for every Web3 icon'
           git push origin HEAD:main
