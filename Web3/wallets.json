@@ -1,0 +1,225 @@
+{
+  "name": "Web3 · 钱包",
+  "icons": [
+    {
+      "name": "okx 欧易 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/okx.png"
+    },
+    {
+      "name": "kraken 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/kraken.png"
+    },
+    {
+      "name": "coinbase 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/coinbase.png"
+    },
+    {
+      "name": "metamask 小狐狸 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/metamask.png"
+    },
+    {
+      "name": "trust 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/trust.png"
+    },
+    {
+      "name": "token-pocket TP 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/token-pocket.png"
+    },
+    {
+      "name": "imtoken 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/imtoken.png"
+    },
+    {
+      "name": "phantom 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/phantom.png"
+    },
+    {
+      "name": "wallet-connect 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/wallet-connect.png"
+    },
+    {
+      "name": "rabby 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/rabby.png"
+    },
+    {
+      "name": "albedo 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/albedo.png"
+    },
+    {
+      "name": "alfa1 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/alfa1.png"
+    },
+    {
+      "name": "alpha-wallet 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/alpha-wallet.png"
+    },
+    {
+      "name": "argent 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/argent.png"
+    },
+    {
+      "name": "atomic 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/atomic.png"
+    },
+    {
+      "name": "backpack 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/backpack.png"
+    },
+    {
+      "name": "bitbox 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/bitbox.png"
+    },
+    {
+      "name": "blue 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/blue.png"
+    },
+    {
+      "name": "clave 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/clave.png"
+    },
+    {
+      "name": "coin98 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/coin98.png"
+    },
+    {
+      "name": "cypherock 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/cypherock.png"
+    },
+    {
+      "name": "daimo 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/daimo.png"
+    },
+    {
+      "name": "enkrypt 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/enkrypt.png"
+    },
+    {
+      "name": "exodus 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/exodus.png"
+    },
+    {
+      "name": "glow 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/glow.png"
+    },
+    {
+      "name": "keplr 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/keplr.png"
+    },
+    {
+      "name": "kukai 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/kukai.png"
+    },
+    {
+      "name": "ledger 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/ledger.png"
+    },
+    {
+      "name": "lit 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/lit.png"
+    },
+    {
+      "name": "lobstr 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/lobstr.png"
+    },
+    {
+      "name": "multis 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/multis.png"
+    },
+    {
+      "name": "my-ether-wallet 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/my-ether-wallet.png"
+    },
+    {
+      "name": "obvious 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/obvious.png"
+    },
+    {
+      "name": "pillar 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/pillar.png"
+    },
+    {
+      "name": "portal 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/portal.png"
+    },
+    {
+      "name": "rabet 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/rabet.png"
+    },
+    {
+      "name": "rainbow 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/rainbow.png"
+    },
+    {
+      "name": "ronin 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/ronin.png"
+    },
+    {
+      "name": "safe 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/safe.png"
+    },
+    {
+      "name": "sender 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/sender.png"
+    },
+    {
+      "name": "sequence 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/sequence.png"
+    },
+    {
+      "name": "solflare 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/solflare.png"
+    },
+    {
+      "name": "soul 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/soul.png"
+    },
+    {
+      "name": "squads 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/squads.png"
+    },
+    {
+      "name": "stella 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/stella.png"
+    },
+    {
+      "name": "temple 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/temple.png"
+    },
+    {
+      "name": "trezor 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/trezor.png"
+    },
+    {
+      "name": "unipass 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/unipass.png"
+    },
+    {
+      "name": "varial 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/varial.png"
+    },
+    {
+      "name": "venly 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/venly.png"
+    },
+    {
+      "name": "wallet-3 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/wallet-3.png"
+    },
+    {
+      "name": "xbull 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/xbull.png"
+    },
+    {
+      "name": "xdefi 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/xdefi.png"
+    },
+    {
+      "name": "zengo 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/zengo.png"
+    },
+    {
+      "name": "zerion 钱包.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets/zerion.png"
+    }
+  ]
+}
