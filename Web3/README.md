@@ -1,14 +1,18 @@
-# Web3 · Quantumult X 彩色图标
+# Web3 · Quantumult X 大图标
 
-长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。币安提供透明大图标和黑色圆底两个版本。更新图标库后，搜索「币安」即可选择。
+长按自定义策略组 → 图标 → ＋，粘贴下表中所需的订阅链接。原订阅默认使用透明版。更新后，重新选择策略组图标即可。
 
-- [交易所（31）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/exchanges.json)
-- [钱包（55）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets.json)
-- [加密货币（1835）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/tokens.json)
-- [公链（214）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks.json)
-- [全部（2135）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/all.json)
+| 分类 | 数量 | 透明 | 黑色圆底 |
+|---|---:|---|---|
+| 交易所 | 30 | [透明](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/exchanges.json) | [黑色圆底](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/black-exchanges.json) |
+| 钱包 | 55 | [透明](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets.json) | [黑色圆底](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/black-wallets.json) |
+| 加密货币 | 1835 | [透明](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/tokens.json) | [黑色圆底](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/black-tokens.json) |
+| 公链 | 214 | [透明](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks.json) | [黑色圆底](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/black-networks.json) |
+| 全部 | 2134 | [透明](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/all.json) | [黑色圆底](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/black.json) |
 
-图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。
+两套图标均为 108 × 108 PNG。透明版按标志的实际范围居中放大，黑色圆底版为边角留出空间。深色标志采用浅色单色版或提高暗部亮度，适合深色界面。
+
+图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1。商标属于各自权利人。
 
 MIT License
 

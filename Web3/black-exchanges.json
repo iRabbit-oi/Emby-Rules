@@ -1,0 +1,125 @@
+{
+  "name": "Web3 · 交易所 · 黑色圆底",
+  "icons": [
+    {
+      "name": "binance 币安 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/binance.png"
+    },
+    {
+      "name": "okx 欧易 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/okx.png"
+    },
+    {
+      "name": "bybit 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/bybit.png"
+    },
+    {
+      "name": "bitget 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/bitget.png"
+    },
+    {
+      "name": "kraken 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/kraken.png"
+    },
+    {
+      "name": "coinbase 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/coinbase.png"
+    },
+    {
+      "name": "gate-io 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/gate-io.png"
+    },
+    {
+      "name": "kucoin 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/kucoin.png"
+    },
+    {
+      "name": "uniswap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/uniswap.png"
+    },
+    {
+      "name": "1inch 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/1inch.png"
+    },
+    {
+      "name": "aevo 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/aevo.png"
+    },
+    {
+      "name": "aquarius 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/aquarius.png"
+    },
+    {
+      "name": "balancer 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/balancer.png"
+    },
+    {
+      "name": "bancor 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/bancor.png"
+    },
+    {
+      "name": "bithumb 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/bithumb.png"
+    },
+    {
+      "name": "bitstamp 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/bitstamp.png"
+    },
+    {
+      "name": "btcturk 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/btcturk.png"
+    },
+    {
+      "name": "coinex 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/coinex.png"
+    },
+    {
+      "name": "cowswap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/cowswap.png"
+    },
+    {
+      "name": "crypto-com 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/crypto-com.png"
+    },
+    {
+      "name": "gemini 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/gemini.png"
+    },
+    {
+      "name": "odos 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/odos.png"
+    },
+    {
+      "name": "pancake-swap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/pancake-swap.png"
+    },
+    {
+      "name": "para-swap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/para-swap.png"
+    },
+    {
+      "name": "paradex 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/paradex.png"
+    },
+    {
+      "name": "paribu 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/paribu.png"
+    },
+    {
+      "name": "soroswap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/soroswap.png"
+    },
+    {
+      "name": "sushiswap 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/sushiswap.png"
+    },
+    {
+      "name": "swissborg 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/swissborg.png"
+    },
+    {
+      "name": "upbit 交易所 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/exchanges/upbit.png"
+    }
+  ]
+}

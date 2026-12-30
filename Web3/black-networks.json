@@ -1,0 +1,861 @@
+{
+  "name": "Web3 · 公链 · 黑色圆底",
+  "icons": [
+    {
+      "name": "kucoin 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kucoin.png"
+    },
+    {
+      "name": "tron 波场 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/tron.png"
+    },
+    {
+      "name": "ethereum 以太坊 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ethereum.png"
+    },
+    {
+      "name": "solana 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/solana.png"
+    },
+    {
+      "name": "binance-smart-chain BSC 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/binance-smart-chain.png"
+    },
+    {
+      "name": "bitcoin 比特币 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/bitcoin.png"
+    },
+    {
+      "name": "ton 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ton.png"
+    },
+    {
+      "name": "sui 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/sui.png"
+    },
+    {
+      "name": "aptos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/aptos.png"
+    },
+    {
+      "name": "abstract 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/abstract.png"
+    },
+    {
+      "name": "acala 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/acala.png"
+    },
+    {
+      "name": "algorand 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/algorand.png"
+    },
+    {
+      "name": "ame-chain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ame-chain.png"
+    },
+    {
+      "name": "animica 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/animica.png"
+    },
+    {
+      "name": "anubis 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/anubis.png"
+    },
+    {
+      "name": "apechain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/apechain.png"
+    },
+    {
+      "name": "apex-layer 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/apex-layer.png"
+    },
+    {
+      "name": "arbitrum-nova 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/arbitrum-nova.png"
+    },
+    {
+      "name": "arbitrum-one 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/arbitrum-one.png"
+    },
+    {
+      "name": "arc 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/arc.png"
+    },
+    {
+      "name": "arweave 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/arweave.png"
+    },
+    {
+      "name": "astar 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/astar.png"
+    },
+    {
+      "name": "aurora 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/aurora.png"
+    },
+    {
+      "name": "autonomys 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/autonomys.png"
+    },
+    {
+      "name": "avalanche 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/avalanche.png"
+    },
+    {
+      "name": "bahamut 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/bahamut.png"
+    },
+    {
+      "name": "base 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/base.png"
+    },
+    {
+      "name": "beam 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/beam.png"
+    },
+    {
+      "name": "berachain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/berachain.png"
+    },
+    {
+      "name": "bitkub-chain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/bitkub-chain.png"
+    },
+    {
+      "name": "blast 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/blast.png"
+    },
+    {
+      "name": "bob 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/bob.png"
+    },
+    {
+      "name": "boba 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/boba.png"
+    },
+    {
+      "name": "botanix 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/botanix.png"
+    },
+    {
+      "name": "bouncebit 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/bouncebit.png"
+    },
+    {
+      "name": "canton 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/canton.png"
+    },
+    {
+      "name": "cardano 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/cardano.png"
+    },
+    {
+      "name": "celo 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/celo.png"
+    },
+    {
+      "name": "chiliz 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/chiliz.png"
+    },
+    {
+      "name": "citrea 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/citrea.png"
+    },
+    {
+      "name": "clover 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/clover.png"
+    },
+    {
+      "name": "codex 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/codex.png"
+    },
+    {
+      "name": "coinex-smart-chain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/coinex-smart-chain.png"
+    },
+    {
+      "name": "conflux 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/conflux.png"
+    },
+    {
+      "name": "corn 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/corn.png"
+    },
+    {
+      "name": "cosmos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/cosmos.png"
+    },
+    {
+      "name": "cosmos-hub 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/cosmos-hub.png"
+    },
+    {
+      "name": "crab 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/crab.png"
+    },
+    {
+      "name": "cronos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/cronos.png"
+    },
+    {
+      "name": "cronos-zkevm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/cronos-zkevm.png"
+    },
+    {
+      "name": "darwinia 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/darwinia.png"
+    },
+    {
+      "name": "diode 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/diode.png"
+    },
+    {
+      "name": "dogechain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/dogechain.png"
+    },
+    {
+      "name": "edgeless 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/edgeless.png"
+    },
+    {
+      "name": "elastos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/elastos.png"
+    },
+    {
+      "name": "elysium 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/elysium.png"
+    },
+    {
+      "name": "energy-web 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/energy-web.png"
+    },
+    {
+      "name": "enuls 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/enuls.png"
+    },
+    {
+      "name": "eos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/eos.png"
+    },
+    {
+      "name": "ethereum-classic 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ethereum-classic.png"
+    },
+    {
+      "name": "etherlink 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/etherlink.png"
+    },
+    {
+      "name": "expchain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/expchain.png"
+    },
+    {
+      "name": "fantom 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fantom.png"
+    },
+    {
+      "name": "filecoin 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/filecoin.png"
+    },
+    {
+      "name": "fio 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fio.png"
+    },
+    {
+      "name": "flare 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/flare.png"
+    },
+    {
+      "name": "fluence 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fluence.png"
+    },
+    {
+      "name": "fluent 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fluent.png"
+    },
+    {
+      "name": "fraxtal 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fraxtal.png"
+    },
+    {
+      "name": "fuel 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fuel.png"
+    },
+    {
+      "name": "fuse 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/fuse.png"
+    },
+    {
+      "name": "genesis-l1 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/genesis-l1.png"
+    },
+    {
+      "name": "gnosis 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/gnosis.png"
+    },
+    {
+      "name": "gravity 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/gravity.png"
+    },
+    {
+      "name": "gunz 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/gunz.png"
+    },
+    {
+      "name": "harmony 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/harmony.png"
+    },
+    {
+      "name": "hashkey 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/hashkey.png"
+    },
+    {
+      "name": "hedera-hashgraph 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/hedera-hashgraph.png"
+    },
+    {
+      "name": "hemi 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/hemi.png"
+    },
+    {
+      "name": "hubble-exchange 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/hubble-exchange.png"
+    },
+    {
+      "name": "hyper-evm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/hyper-evm.png"
+    },
+    {
+      "name": "immutable 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/immutable.png"
+    },
+    {
+      "name": "injective 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/injective.png"
+    },
+    {
+      "name": "ink 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ink.png"
+    },
+    {
+      "name": "iota-evm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/iota-evm.png"
+    },
+    {
+      "name": "iotex 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/iotex.png"
+    },
+    {
+      "name": "japan-open-chain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/japan-open-chain.png"
+    },
+    {
+      "name": "juno 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/juno.png"
+    },
+    {
+      "name": "juris 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/juris.png"
+    },
+    {
+      "name": "kaia 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kaia.png"
+    },
+    {
+      "name": "kakarot 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kakarot.png"
+    },
+    {
+      "name": "kardia 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kardia.png"
+    },
+    {
+      "name": "karura 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/karura.png"
+    },
+    {
+      "name": "katana 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/katana.png"
+    },
+    {
+      "name": "kava 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kava.png"
+    },
+    {
+      "name": "kroma 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kroma.png"
+    },
+    {
+      "name": "kujira 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/kujira.png"
+    },
+    {
+      "name": "l3x 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/l3x.png"
+    },
+    {
+      "name": "lava-network 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lava-network.png"
+    },
+    {
+      "name": "lens 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lens.png"
+    },
+    {
+      "name": "lightlink 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lightlink.png"
+    },
+    {
+      "name": "linea 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/linea.png"
+    },
+    {
+      "name": "lisk 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lisk.png"
+    },
+    {
+      "name": "litecoin 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/litecoin.png"
+    },
+    {
+      "name": "loopring 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/loopring.png"
+    },
+    {
+      "name": "lukso 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lukso.png"
+    },
+    {
+      "name": "lumia 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lumia.png"
+    },
+    {
+      "name": "lumio 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lumio.png"
+    },
+    {
+      "name": "lycan 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lycan.png"
+    },
+    {
+      "name": "lyra 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/lyra.png"
+    },
+    {
+      "name": "manta-pacific 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/manta-pacific.png"
+    },
+    {
+      "name": "mantle 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/mantle.png"
+    },
+    {
+      "name": "mantra 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/mantra.png"
+    },
+    {
+      "name": "mega-eth 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/mega-eth.png"
+    },
+    {
+      "name": "meter 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/meter.png"
+    },
+    {
+      "name": "metis-andromeda 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/metis-andromeda.png"
+    },
+    {
+      "name": "milkomeda-a1 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/milkomeda-a1.png"
+    },
+    {
+      "name": "milkomeda-c1 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/milkomeda-c1.png"
+    },
+    {
+      "name": "minima 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/minima.png"
+    },
+    {
+      "name": "mint 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/mint.png"
+    },
+    {
+      "name": "mode 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/mode.png"
+    },
+    {
+      "name": "monad 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/monad.png"
+    },
+    {
+      "name": "moonbase 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/moonbase.png"
+    },
+    {
+      "name": "moonbase-alpha 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/moonbase-alpha.png"
+    },
+    {
+      "name": "moonbeam 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/moonbeam.png"
+    },
+    {
+      "name": "moonriver 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/moonriver.png"
+    },
+    {
+      "name": "movement 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/movement.png"
+    },
+    {
+      "name": "multiversx 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/multiversx.png"
+    },
+    {
+      "name": "nahmii 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/nahmii.png"
+    },
+    {
+      "name": "near-protocol 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/near-protocol.png"
+    },
+    {
+      "name": "neo-x 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/neo-x.png"
+    },
+    {
+      "name": "neon-evm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/neon-evm.png"
+    },
+    {
+      "name": "nexis 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/nexis.png"
+    },
+    {
+      "name": "nibiru 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/nibiru.png"
+    },
+    {
+      "name": "oasys 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/oasys.png"
+    },
+    {
+      "name": "okex 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/okex.png"
+    },
+    {
+      "name": "ontology 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ontology.png"
+    },
+    {
+      "name": "optimism 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/optimism.png"
+    },
+    {
+      "name": "optopia 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/optopia.png"
+    },
+    {
+      "name": "orderly 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/orderly.png"
+    },
+    {
+      "name": "osmosis 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/osmosis.png"
+    },
+    {
+      "name": "ozean 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ozean.png"
+    },
+    {
+      "name": "paradex 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/paradex.png"
+    },
+    {
+      "name": "peaq 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/peaq.png"
+    },
+    {
+      "name": "plasma 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/plasma.png"
+    },
+    {
+      "name": "plume 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/plume.png"
+    },
+    {
+      "name": "polkadot 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/polkadot.png"
+    },
+    {
+      "name": "polygon 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/polygon.png"
+    },
+    {
+      "name": "polygon-zkevm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/polygon-zkevm.png"
+    },
+    {
+      "name": "prom 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/prom.png"
+    },
+    {
+      "name": "pulsechain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/pulsechain.png"
+    },
+    {
+      "name": "push 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/push.png"
+    },
+    {
+      "name": "rabbit 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/rabbit.png"
+    },
+    {
+      "name": "rari 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/rari.png"
+    },
+    {
+      "name": "rei 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/rei.png"
+    },
+    {
+      "name": "reya 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/reya.png"
+    },
+    {
+      "name": "robinhood 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/robinhood.png"
+    },
+    {
+      "name": "rollux 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/rollux.png"
+    },
+    {
+      "name": "ronin 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ronin.png"
+    },
+    {
+      "name": "rootstock 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/rootstock.png"
+    },
+    {
+      "name": "scroll 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/scroll.png"
+    },
+    {
+      "name": "sei-network 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/sei-network.png"
+    },
+    {
+      "name": "shiden 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/shiden.png"
+    },
+    {
+      "name": "shimmer-evm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/shimmer-evm.png"
+    },
+    {
+      "name": "silicon 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/silicon.png"
+    },
+    {
+      "name": "soneium 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/soneium.png"
+    },
+    {
+      "name": "songbird 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/songbird.png"
+    },
+    {
+      "name": "sonic 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/sonic.png"
+    },
+    {
+      "name": "stable 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/stable.png"
+    },
+    {
+      "name": "stacks 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/stacks.png"
+    },
+    {
+      "name": "stargaze 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/stargaze.png"
+    },
+    {
+      "name": "starknet 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/starknet.png"
+    },
+    {
+      "name": "status 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/status.png"
+    },
+    {
+      "name": "stellar 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/stellar.png"
+    },
+    {
+      "name": "step 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/step.png"
+    },
+    {
+      "name": "super-seed 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/super-seed.png"
+    },
+    {
+      "name": "supra-movevm 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/supra-movevm.png"
+    },
+    {
+      "name": "swell 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/swell.png"
+    },
+    {
+      "name": "symbiosis 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/symbiosis.png"
+    },
+    {
+      "name": "sys 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/sys.png"
+    },
+    {
+      "name": "taiko 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/taiko.png"
+    },
+    {
+      "name": "telos 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/telos.png"
+    },
+    {
+      "name": "tempo 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/tempo.png"
+    },
+    {
+      "name": "tenet 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/tenet.png"
+    },
+    {
+      "name": "terra-classic 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/terra-classic.png"
+    },
+    {
+      "name": "theta 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/theta.png"
+    },
+    {
+      "name": "thundercore 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/thundercore.png"
+    },
+    {
+      "name": "tombchain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/tombchain.png"
+    },
+    {
+      "name": "treasure 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/treasure.png"
+    },
+    {
+      "name": "ubiq 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ubiq.png"
+    },
+    {
+      "name": "ultra 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ultra.png"
+    },
+    {
+      "name": "ultron 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/ultron.png"
+    },
+    {
+      "name": "unichain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/unichain.png"
+    },
+    {
+      "name": "uptick 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/uptick.png"
+    },
+    {
+      "name": "vana 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/vana.png"
+    },
+    {
+      "name": "vanar 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/vanar.png"
+    },
+    {
+      "name": "vara 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/vara.png"
+    },
+    {
+      "name": "vaulta 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/vaulta.png"
+    },
+    {
+      "name": "velas 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/velas.png"
+    },
+    {
+      "name": "viction 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/viction.png"
+    },
+    {
+      "name": "wax 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/wax.png"
+    },
+    {
+      "name": "wemix 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/wemix.png"
+    },
+    {
+      "name": "world 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/world.png"
+    },
+    {
+      "name": "x-layer 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/x-layer.png"
+    },
+    {
+      "name": "xai 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/xai.png"
+    },
+    {
+      "name": "xdc 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/xdc.png"
+    },
+    {
+      "name": "xrp 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/xrp.png"
+    },
+    {
+      "name": "zero-network 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zero-network.png"
+    },
+    {
+      "name": "zeta-chain 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zeta-chain.png"
+    },
+    {
+      "name": "zilliqa 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zilliqa.png"
+    },
+    {
+      "name": "zircuit 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zircuit.png"
+    },
+    {
+      "name": "zksync 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zksync.png"
+    },
+    {
+      "name": "zora 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zora.png"
+    },
+    {
+      "name": "zyx 公链 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/networks/zyx.png"
+    }
+  ]
+}

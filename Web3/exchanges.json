@@ -2,128 +2,124 @@
   "name": "Web3 · 交易所",
   "icons": [
     {
-      "name": "binance 币安 透明大图标.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/binance-large.png"
+      "name": "binance 币安 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/binance.png"
     },
     {
-      "name": "binance 币安 黑色圆底.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/binance-round.png"
+      "name": "okx 欧易 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/okx.png"
     },
     {
-      "name": "okx 欧易 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/okx.png"
+      "name": "bybit 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/bybit.png"
     },
     {
-      "name": "bybit 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/bybit.png"
+      "name": "bitget 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/bitget.png"
     },
     {
-      "name": "bitget 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/bitget.png"
+      "name": "kraken 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/kraken.png"
     },
     {
-      "name": "kraken 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/kraken.png"
+      "name": "coinbase 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/coinbase.png"
     },
     {
-      "name": "coinbase 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/coinbase.png"
+      "name": "gate-io 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/gate-io.png"
     },
     {
-      "name": "gate-io 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/gate-io.png"
+      "name": "kucoin 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/kucoin.png"
     },
     {
-      "name": "kucoin 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/kucoin.png"
+      "name": "uniswap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/uniswap.png"
     },
     {
-      "name": "uniswap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/uniswap.png"
+      "name": "1inch 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/1inch.png"
     },
     {
-      "name": "1inch 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/1inch.png"
+      "name": "aevo 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/aevo.png"
     },
     {
-      "name": "aevo 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/aevo.png"
+      "name": "aquarius 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/aquarius.png"
     },
     {
-      "name": "aquarius 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/aquarius.png"
+      "name": "balancer 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/balancer.png"
     },
     {
-      "name": "balancer 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/balancer.png"
+      "name": "bancor 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/bancor.png"
     },
     {
-      "name": "bancor 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/bancor.png"
+      "name": "bithumb 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/bithumb.png"
     },
     {
-      "name": "bithumb 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/bithumb.png"
+      "name": "bitstamp 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/bitstamp.png"
     },
     {
-      "name": "bitstamp 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/bitstamp.png"
+      "name": "btcturk 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/btcturk.png"
     },
     {
-      "name": "btcturk 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/btcturk.png"
+      "name": "coinex 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/coinex.png"
     },
     {
-      "name": "coinex 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/coinex.png"
+      "name": "cowswap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/cowswap.png"
     },
     {
-      "name": "cowswap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/cowswap.png"
+      "name": "crypto-com 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/crypto-com.png"
     },
     {
-      "name": "crypto-com 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/crypto-com.png"
+      "name": "gemini 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/gemini.png"
     },
     {
-      "name": "gemini 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/gemini.png"
+      "name": "odos 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/odos.png"
     },
     {
-      "name": "odos 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/odos.png"
+      "name": "pancake-swap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/pancake-swap.png"
     },
     {
-      "name": "pancake-swap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/pancake-swap.png"
+      "name": "para-swap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/para-swap.png"
     },
     {
-      "name": "para-swap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/para-swap.png"
+      "name": "paradex 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/paradex.png"
     },
     {
-      "name": "paradex 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/paradex.png"
+      "name": "paribu 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/paribu.png"
     },
     {
-      "name": "paribu 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/paribu.png"
+      "name": "soroswap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/soroswap.png"
     },
     {
-      "name": "soroswap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/soroswap.png"
+      "name": "sushiswap 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/sushiswap.png"
     },
     {
-      "name": "sushiswap 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/sushiswap.png"
+      "name": "swissborg 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/swissborg.png"
     },
     {
-      "name": "swissborg 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/swissborg.png"
-    },
-    {
-      "name": "upbit 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/upbit.png"
+      "name": "upbit 交易所 透明.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/large/exchanges/upbit.png"
     }
   ]
 }

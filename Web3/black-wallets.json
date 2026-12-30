@@ -1,0 +1,225 @@
+{
+  "name": "Web3 · 钱包 · 黑色圆底",
+  "icons": [
+    {
+      "name": "okx 欧易 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/okx.png"
+    },
+    {
+      "name": "kraken 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/kraken.png"
+    },
+    {
+      "name": "coinbase 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/coinbase.png"
+    },
+    {
+      "name": "metamask 小狐狸 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/metamask.png"
+    },
+    {
+      "name": "trust 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/trust.png"
+    },
+    {
+      "name": "token-pocket TP 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/token-pocket.png"
+    },
+    {
+      "name": "imtoken 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/imtoken.png"
+    },
+    {
+      "name": "phantom 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/phantom.png"
+    },
+    {
+      "name": "wallet-connect 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/wallet-connect.png"
+    },
+    {
+      "name": "rabby 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/rabby.png"
+    },
+    {
+      "name": "albedo 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/albedo.png"
+    },
+    {
+      "name": "alfa1 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/alfa1.png"
+    },
+    {
+      "name": "alpha-wallet 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/alpha-wallet.png"
+    },
+    {
+      "name": "argent 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/argent.png"
+    },
+    {
+      "name": "atomic 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/atomic.png"
+    },
+    {
+      "name": "backpack 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/backpack.png"
+    },
+    {
+      "name": "bitbox 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/bitbox.png"
+    },
+    {
+      "name": "blue 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/blue.png"
+    },
+    {
+      "name": "clave 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/clave.png"
+    },
+    {
+      "name": "coin98 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/coin98.png"
+    },
+    {
+      "name": "cypherock 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/cypherock.png"
+    },
+    {
+      "name": "daimo 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/daimo.png"
+    },
+    {
+      "name": "enkrypt 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/enkrypt.png"
+    },
+    {
+      "name": "exodus 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/exodus.png"
+    },
+    {
+      "name": "glow 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/glow.png"
+    },
+    {
+      "name": "keplr 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/keplr.png"
+    },
+    {
+      "name": "kukai 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/kukai.png"
+    },
+    {
+      "name": "ledger 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/ledger.png"
+    },
+    {
+      "name": "lit 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/lit.png"
+    },
+    {
+      "name": "lobstr 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/lobstr.png"
+    },
+    {
+      "name": "multis 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/multis.png"
+    },
+    {
+      "name": "my-ether-wallet 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/my-ether-wallet.png"
+    },
+    {
+      "name": "obvious 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/obvious.png"
+    },
+    {
+      "name": "pillar 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/pillar.png"
+    },
+    {
+      "name": "portal 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/portal.png"
+    },
+    {
+      "name": "rabet 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/rabet.png"
+    },
+    {
+      "name": "rainbow 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/rainbow.png"
+    },
+    {
+      "name": "ronin 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/ronin.png"
+    },
+    {
+      "name": "safe 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/safe.png"
+    },
+    {
+      "name": "sender 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/sender.png"
+    },
+    {
+      "name": "sequence 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/sequence.png"
+    },
+    {
+      "name": "solflare 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/solflare.png"
+    },
+    {
+      "name": "soul 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/soul.png"
+    },
+    {
+      "name": "squads 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/squads.png"
+    },
+    {
+      "name": "stella 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/stella.png"
+    },
+    {
+      "name": "temple 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/temple.png"
+    },
+    {
+      "name": "trezor 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/trezor.png"
+    },
+    {
+      "name": "unipass 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/unipass.png"
+    },
+    {
+      "name": "varial 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/varial.png"
+    },
+    {
+      "name": "venly 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/venly.png"
+    },
+    {
+      "name": "wallet-3 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/wallet-3.png"
+    },
+    {
+      "name": "xbull 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/xbull.png"
+    },
+    {
+      "name": "xdefi 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/xdefi.png"
+    },
+    {
+      "name": "zengo 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/zengo.png"
+    },
+    {
+      "name": "zerion 钱包 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/black/wallets/zerion.png"
+    }
+  ]
+}
