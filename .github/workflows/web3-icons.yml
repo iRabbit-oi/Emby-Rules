@@ -62,10 +62,20 @@ jobs:
              throw Error("Expected a 108 px badge with transparent corners");
            return pic;
           }
+          function largeBinanceMark(root){
+           // The branded mark spans 18 units. A centered 20-unit viewport leaves 5% on each side.
+           const source=fs.readFileSync(root+"branded/binance.svg.js","utf8");
+           const svg=source.match(/<svg[\s\S]*?<\/svg>/)[0].replace('viewBox="0 0 24 24"','viewBox="2 2 20 20"');
+           const pic=new Resvg(svg,{font:{loadSystemFonts:false},fitTo:{mode:"width",value:108}}).render();
+           const px=pic.pixels;
+           if(pic.width!==108||pic.height!==108||px[3]||px[4*(54*108+54)+3]!==255)
+             throw Error("Invalid Binance mark");
+           return pic.asPng();
+          }
           const groups={exchanges:"交易所",wallets:"钱包",tokens:"加密货币",networks:"公链"};
           const first="binance okx bybit bitget kraken coinbase gate-io kucoin uniswap metamask trust token-pocket imtoken phantom wallet-connect rabby BTC ETH USDT USDC BNB SOL TRX TON SUI APT XRP DOGE tron ethereum solana binance-smart-chain bitcoin ton sui aptos".split(" ");
           const alias={binance:"币安",okx:"欧易",metamask:"小狐狸","token-pocket":"TP","binance-smart-chain":"BSC",tron:"波场",bitcoin:"比特币",ethereum:"以太坊",BTC:"比特币",ETH:"以太坊",USDT:"泰达币"};
-          let all=[],doc="# Web3 · Quantumult X 彩色图标\n\n长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。已有方形图标时，更新图标库后重新选一次对应图标。\n\n";
+          let all=[],doc="# Web3 · Quantumult X 彩色图标\n\n长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。币安提供透明大图标和黑色圆底两个版本。更新图标库后，搜索「币安」即可选择。\n\n";
           function save(k,name,icons){
            fs.writeFileSync("Web3/"+k+".json",JSON.stringify({name:"Web3 · "+name,icons},null,2)+"\n");
            doc+="- ["+name+"（"+icons.length+"）]("+base+k+".json)\n";
@@ -91,13 +101,23 @@ jobs:
              png=pic.asPng();break;
             }
             if(!png)throw Error(id);
+            if(k==="exchanges"&&id==="binance"){
+             const large=largeBinanceMark(root);
+             // Keep the old URL useful for existing policies. New filenames avoid reusing cached pictures.
+             fs.writeFileSync(dir+"/binance.png",large);
+             fs.writeFileSync(dir+"/binance-large.png",large);
+             fs.writeFileSync(dir+"/binance-round.png",png);
+             icons.push({name:"binance 币安 透明大图标.png",url:iconBase+"exchanges/binance-large.png"},
+                        {name:"binance 币安 黑色圆底.png",url:iconBase+"exchanges/binance-round.png"});
+             continue;
+            }
             fs.writeFileSync(dir+"/"+id+".png",png);
             icons.push({name:id+(alias[id]?" "+alias[id]:"")+" "+label+".png",url:iconBase+k+"/"+id+".png"});
            }
            save(k,label,icons);all.push(...icons);
           }
           save("all","全部",all);
-          fs.writeFileSync("Web3/README.md",doc+"\n图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 圆形 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。\n\n"+fs.readFileSync("LICENSE","utf8")+"\n");
+          fs.writeFileSync("Web3/README.md",doc+"\n图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。\n\n"+fs.readFileSync("LICENSE","utf8")+"\n");
           NODE_END
           node build.cjs
           mkdir -p "$GITHUB_WORKSPACE/Web3"
@@ -106,5 +126,5 @@ jobs:
         run: |
           git add -- Web3/
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish circular Web3 PNG icons and Quantumult X galleries'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish larger transparent Binance icon and retain the round version'
           git push origin HEAD:main
