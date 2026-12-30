@@ -3,859 +3,859 @@
   "icons": [
     {
       "name": "kucoin 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kucoin.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kucoin.png"
     },
     {
       "name": "tron 波场 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/tron.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/tron.png"
     },
     {
       "name": "ethereum 以太坊 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ethereum.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ethereum.png"
     },
     {
       "name": "solana 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/solana.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/solana.png"
     },
     {
       "name": "binance-smart-chain BSC 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/binance-smart-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/binance-smart-chain.png"
     },
     {
       "name": "bitcoin 比特币 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/bitcoin.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/bitcoin.png"
     },
     {
       "name": "ton 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ton.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ton.png"
     },
     {
       "name": "sui 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/sui.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/sui.png"
     },
     {
       "name": "aptos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/aptos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/aptos.png"
     },
     {
       "name": "abstract 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/abstract.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/abstract.png"
     },
     {
       "name": "acala 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/acala.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/acala.png"
     },
     {
       "name": "algorand 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/algorand.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/algorand.png"
     },
     {
       "name": "ame-chain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ame-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ame-chain.png"
     },
     {
       "name": "animica 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/animica.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/animica.png"
     },
     {
       "name": "anubis 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/anubis.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/anubis.png"
     },
     {
       "name": "apechain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/apechain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/apechain.png"
     },
     {
       "name": "apex-layer 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/apex-layer.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/apex-layer.png"
     },
     {
       "name": "arbitrum-nova 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/arbitrum-nova.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/arbitrum-nova.png"
     },
     {
       "name": "arbitrum-one 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/arbitrum-one.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/arbitrum-one.png"
     },
     {
       "name": "arc 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/arc.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/arc.png"
     },
     {
       "name": "arweave 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/arweave.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/arweave.png"
     },
     {
       "name": "astar 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/astar.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/astar.png"
     },
     {
       "name": "aurora 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/aurora.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/aurora.png"
     },
     {
       "name": "autonomys 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/autonomys.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/autonomys.png"
     },
     {
       "name": "avalanche 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/avalanche.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/avalanche.png"
     },
     {
       "name": "bahamut 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/bahamut.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/bahamut.png"
     },
     {
       "name": "base 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/base.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/base.png"
     },
     {
       "name": "beam 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/beam.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/beam.png"
     },
     {
       "name": "berachain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/berachain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/berachain.png"
     },
     {
       "name": "bitkub-chain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/bitkub-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/bitkub-chain.png"
     },
     {
       "name": "blast 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/blast.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/blast.png"
     },
     {
       "name": "bob 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/bob.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/bob.png"
     },
     {
       "name": "boba 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/boba.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/boba.png"
     },
     {
       "name": "botanix 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/botanix.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/botanix.png"
     },
     {
       "name": "bouncebit 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/bouncebit.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/bouncebit.png"
     },
     {
       "name": "canton 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/canton.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/canton.png"
     },
     {
       "name": "cardano 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/cardano.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/cardano.png"
     },
     {
       "name": "celo 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/celo.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/celo.png"
     },
     {
       "name": "chiliz 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/chiliz.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/chiliz.png"
     },
     {
       "name": "citrea 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/citrea.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/citrea.png"
     },
     {
       "name": "clover 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/clover.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/clover.png"
     },
     {
       "name": "codex 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/codex.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/codex.png"
     },
     {
       "name": "coinex-smart-chain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/coinex-smart-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/coinex-smart-chain.png"
     },
     {
       "name": "conflux 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/conflux.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/conflux.png"
     },
     {
       "name": "corn 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/corn.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/corn.png"
     },
     {
       "name": "cosmos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/cosmos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/cosmos.png"
     },
     {
       "name": "cosmos-hub 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/cosmos-hub.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/cosmos-hub.png"
     },
     {
       "name": "crab 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/crab.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/crab.png"
     },
     {
       "name": "cronos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/cronos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/cronos.png"
     },
     {
       "name": "cronos-zkevm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/cronos-zkevm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/cronos-zkevm.png"
     },
     {
       "name": "darwinia 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/darwinia.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/darwinia.png"
     },
     {
       "name": "diode 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/diode.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/diode.png"
     },
     {
       "name": "dogechain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/dogechain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/dogechain.png"
     },
     {
       "name": "edgeless 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/edgeless.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/edgeless.png"
     },
     {
       "name": "elastos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/elastos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/elastos.png"
     },
     {
       "name": "elysium 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/elysium.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/elysium.png"
     },
     {
       "name": "energy-web 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/energy-web.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/energy-web.png"
     },
     {
       "name": "enuls 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/enuls.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/enuls.png"
     },
     {
       "name": "eos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/eos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/eos.png"
     },
     {
       "name": "ethereum-classic 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ethereum-classic.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ethereum-classic.png"
     },
     {
       "name": "etherlink 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/etherlink.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/etherlink.png"
     },
     {
       "name": "expchain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/expchain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/expchain.png"
     },
     {
       "name": "fantom 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fantom.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fantom.png"
     },
     {
       "name": "filecoin 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/filecoin.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/filecoin.png"
     },
     {
       "name": "fio 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fio.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fio.png"
     },
     {
       "name": "flare 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/flare.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/flare.png"
     },
     {
       "name": "fluence 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fluence.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fluence.png"
     },
     {
       "name": "fluent 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fluent.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fluent.png"
     },
     {
       "name": "fraxtal 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fraxtal.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fraxtal.png"
     },
     {
       "name": "fuel 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fuel.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fuel.png"
     },
     {
       "name": "fuse 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/fuse.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/fuse.png"
     },
     {
       "name": "genesis-l1 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/genesis-l1.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/genesis-l1.png"
     },
     {
       "name": "gnosis 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/gnosis.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/gnosis.png"
     },
     {
       "name": "gravity 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/gravity.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/gravity.png"
     },
     {
       "name": "gunz 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/gunz.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/gunz.png"
     },
     {
       "name": "harmony 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/harmony.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/harmony.png"
     },
     {
       "name": "hashkey 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/hashkey.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/hashkey.png"
     },
     {
       "name": "hedera-hashgraph 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/hedera-hashgraph.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/hedera-hashgraph.png"
     },
     {
       "name": "hemi 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/hemi.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/hemi.png"
     },
     {
       "name": "hubble-exchange 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/hubble-exchange.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/hubble-exchange.png"
     },
     {
       "name": "hyper-evm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/hyper-evm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/hyper-evm.png"
     },
     {
       "name": "immutable 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/immutable.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/immutable.png"
     },
     {
       "name": "injective 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/injective.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/injective.png"
     },
     {
       "name": "ink 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ink.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ink.png"
     },
     {
       "name": "iota-evm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/iota-evm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/iota-evm.png"
     },
     {
       "name": "iotex 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/iotex.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/iotex.png"
     },
     {
       "name": "japan-open-chain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/japan-open-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/japan-open-chain.png"
     },
     {
       "name": "juno 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/juno.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/juno.png"
     },
     {
       "name": "juris 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/juris.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/juris.png"
     },
     {
       "name": "kaia 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kaia.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kaia.png"
     },
     {
       "name": "kakarot 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kakarot.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kakarot.png"
     },
     {
       "name": "kardia 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kardia.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kardia.png"
     },
     {
       "name": "karura 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/karura.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/karura.png"
     },
     {
       "name": "katana 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/katana.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/katana.png"
     },
     {
       "name": "kava 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kava.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kava.png"
     },
     {
       "name": "kroma 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kroma.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kroma.png"
     },
     {
       "name": "kujira 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/kujira.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/kujira.png"
     },
     {
       "name": "l3x 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/l3x.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/l3x.png"
     },
     {
       "name": "lava-network 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lava-network.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lava-network.png"
     },
     {
       "name": "lens 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lens.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lens.png"
     },
     {
       "name": "lightlink 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lightlink.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lightlink.png"
     },
     {
       "name": "linea 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/linea.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/linea.png"
     },
     {
       "name": "lisk 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lisk.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lisk.png"
     },
     {
       "name": "litecoin 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/litecoin.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/litecoin.png"
     },
     {
       "name": "loopring 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/loopring.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/loopring.png"
     },
     {
       "name": "lukso 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lukso.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lukso.png"
     },
     {
       "name": "lumia 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lumia.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lumia.png"
     },
     {
       "name": "lumio 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lumio.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lumio.png"
     },
     {
       "name": "lycan 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lycan.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lycan.png"
     },
     {
       "name": "lyra 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/lyra.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/lyra.png"
     },
     {
       "name": "manta-pacific 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/manta-pacific.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/manta-pacific.png"
     },
     {
       "name": "mantle 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/mantle.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/mantle.png"
     },
     {
       "name": "mantra 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/mantra.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/mantra.png"
     },
     {
       "name": "mega-eth 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/mega-eth.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/mega-eth.png"
     },
     {
       "name": "meter 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/meter.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/meter.png"
     },
     {
       "name": "metis-andromeda 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/metis-andromeda.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/metis-andromeda.png"
     },
     {
       "name": "milkomeda-a1 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/milkomeda-a1.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/milkomeda-a1.png"
     },
     {
       "name": "milkomeda-c1 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/milkomeda-c1.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/milkomeda-c1.png"
     },
     {
       "name": "minima 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/minima.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/minima.png"
     },
     {
       "name": "mint 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/mint.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/mint.png"
     },
     {
       "name": "mode 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/mode.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/mode.png"
     },
     {
       "name": "monad 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/monad.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/monad.png"
     },
     {
       "name": "moonbase 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/moonbase.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/moonbase.png"
     },
     {
       "name": "moonbase-alpha 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/moonbase-alpha.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/moonbase-alpha.png"
     },
     {
       "name": "moonbeam 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/moonbeam.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/moonbeam.png"
     },
     {
       "name": "moonriver 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/moonriver.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/moonriver.png"
     },
     {
       "name": "movement 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/movement.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/movement.png"
     },
     {
       "name": "multiversx 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/multiversx.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/multiversx.png"
     },
     {
       "name": "nahmii 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/nahmii.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/nahmii.png"
     },
     {
       "name": "near-protocol 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/near-protocol.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/near-protocol.png"
     },
     {
       "name": "neo-x 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/neo-x.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/neo-x.png"
     },
     {
       "name": "neon-evm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/neon-evm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/neon-evm.png"
     },
     {
       "name": "nexis 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/nexis.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/nexis.png"
     },
     {
       "name": "nibiru 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/nibiru.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/nibiru.png"
     },
     {
       "name": "oasys 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/oasys.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/oasys.png"
     },
     {
       "name": "okex 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/okex.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/okex.png"
     },
     {
       "name": "ontology 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ontology.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ontology.png"
     },
     {
       "name": "optimism 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/optimism.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/optimism.png"
     },
     {
       "name": "optopia 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/optopia.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/optopia.png"
     },
     {
       "name": "orderly 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/orderly.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/orderly.png"
     },
     {
       "name": "osmosis 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/osmosis.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/osmosis.png"
     },
     {
       "name": "ozean 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ozean.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ozean.png"
     },
     {
       "name": "paradex 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/paradex.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/paradex.png"
     },
     {
       "name": "peaq 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/peaq.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/peaq.png"
     },
     {
       "name": "plasma 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/plasma.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/plasma.png"
     },
     {
       "name": "plume 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/plume.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/plume.png"
     },
     {
       "name": "polkadot 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/polkadot.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/polkadot.png"
     },
     {
       "name": "polygon 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/polygon.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/polygon.png"
     },
     {
       "name": "polygon-zkevm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/polygon-zkevm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/polygon-zkevm.png"
     },
     {
       "name": "prom 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/prom.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/prom.png"
     },
     {
       "name": "pulsechain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/pulsechain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/pulsechain.png"
     },
     {
       "name": "push 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/push.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/push.png"
     },
     {
       "name": "rabbit 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/rabbit.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/rabbit.png"
     },
     {
       "name": "rari 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/rari.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/rari.png"
     },
     {
       "name": "rei 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/rei.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/rei.png"
     },
     {
       "name": "reya 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/reya.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/reya.png"
     },
     {
       "name": "robinhood 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/robinhood.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/robinhood.png"
     },
     {
       "name": "rollux 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/rollux.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/rollux.png"
     },
     {
       "name": "ronin 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ronin.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ronin.png"
     },
     {
       "name": "rootstock 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/rootstock.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/rootstock.png"
     },
     {
       "name": "scroll 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/scroll.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/scroll.png"
     },
     {
       "name": "sei-network 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/sei-network.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/sei-network.png"
     },
     {
       "name": "shiden 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/shiden.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/shiden.png"
     },
     {
       "name": "shimmer-evm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/shimmer-evm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/shimmer-evm.png"
     },
     {
       "name": "silicon 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/silicon.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/silicon.png"
     },
     {
       "name": "soneium 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/soneium.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/soneium.png"
     },
     {
       "name": "songbird 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/songbird.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/songbird.png"
     },
     {
       "name": "sonic 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/sonic.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/sonic.png"
     },
     {
       "name": "stable 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/stable.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/stable.png"
     },
     {
       "name": "stacks 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/stacks.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/stacks.png"
     },
     {
       "name": "stargaze 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/stargaze.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/stargaze.png"
     },
     {
       "name": "starknet 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/starknet.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/starknet.png"
     },
     {
       "name": "status 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/status.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/status.png"
     },
     {
       "name": "stellar 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/stellar.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/stellar.png"
     },
     {
       "name": "step 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/step.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/step.png"
     },
     {
       "name": "super-seed 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/super-seed.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/super-seed.png"
     },
     {
       "name": "supra-movevm 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/supra-movevm.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/supra-movevm.png"
     },
     {
       "name": "swell 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/swell.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/swell.png"
     },
     {
       "name": "symbiosis 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/symbiosis.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/symbiosis.png"
     },
     {
       "name": "sys 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/sys.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/sys.png"
     },
     {
       "name": "taiko 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/taiko.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/taiko.png"
     },
     {
       "name": "telos 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/telos.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/telos.png"
     },
     {
       "name": "tempo 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/tempo.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/tempo.png"
     },
     {
       "name": "tenet 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/tenet.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/tenet.png"
     },
     {
       "name": "terra-classic 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/terra-classic.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/terra-classic.png"
     },
     {
       "name": "theta 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/theta.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/theta.png"
     },
     {
       "name": "thundercore 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/thundercore.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/thundercore.png"
     },
     {
       "name": "tombchain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/tombchain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/tombchain.png"
     },
     {
       "name": "treasure 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/treasure.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/treasure.png"
     },
     {
       "name": "ubiq 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ubiq.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ubiq.png"
     },
     {
       "name": "ultra 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ultra.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ultra.png"
     },
     {
       "name": "ultron 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/ultron.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/ultron.png"
     },
     {
       "name": "unichain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/unichain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/unichain.png"
     },
     {
       "name": "uptick 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/uptick.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/uptick.png"
     },
     {
       "name": "vana 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/vana.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/vana.png"
     },
     {
       "name": "vanar 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/vanar.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/vanar.png"
     },
     {
       "name": "vara 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/vara.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/vara.png"
     },
     {
       "name": "vaulta 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/vaulta.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/vaulta.png"
     },
     {
       "name": "velas 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/velas.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/velas.png"
     },
     {
       "name": "viction 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/viction.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/viction.png"
     },
     {
       "name": "wax 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/wax.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/wax.png"
     },
     {
       "name": "wemix 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/wemix.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/wemix.png"
     },
     {
       "name": "world 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/world.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/world.png"
     },
     {
       "name": "x-layer 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/x-layer.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/x-layer.png"
     },
     {
       "name": "xai 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/xai.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/xai.png"
     },
     {
       "name": "xdc 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/xdc.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/xdc.png"
     },
     {
       "name": "xrp 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/xrp.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/xrp.png"
     },
     {
       "name": "zero-network 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zero-network.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zero-network.png"
     },
     {
       "name": "zeta-chain 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zeta-chain.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zeta-chain.png"
     },
     {
       "name": "zilliqa 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zilliqa.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zilliqa.png"
     },
     {
       "name": "zircuit 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zircuit.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zircuit.png"
     },
     {
       "name": "zksync 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zksync.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zksync.png"
     },
     {
       "name": "zora 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zora.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zora.png"
     },
     {
       "name": "zyx 公链.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks/zyx.png"
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/networks/zyx.png"
     }
   ]
 }

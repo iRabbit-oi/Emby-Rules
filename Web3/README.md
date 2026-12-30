@@ -1,6 +1,6 @@
 # Web3 · Quantumult X 彩色图标
 
-长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。
+长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。已有方形图标时，更新图标库后重新选一次对应图标。
 
 - [交易所（30）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/exchanges.json)
 - [钱包（55）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets.json)
@@ -8,7 +8,7 @@
 - [公链（214）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks.json)
 - [全部（2134）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/all.json)
 
-图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，优先使用品牌背景版。商标属于各自权利人。
+图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 圆形 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。
 
 MIT License
 
