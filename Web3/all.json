@@ -2,8 +2,12 @@
   "name": "Web3 · 全部",
   "icons": [
     {
-      "name": "binance 币安 交易所.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/binance.png"
+      "name": "binance 币安 透明大图标.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/binance-large.png"
+    },
+    {
+      "name": "binance 币安 黑色圆底.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Web3/exchanges/binance-round.png"
     },
     {
       "name": "okx 欧易 交易所.png",

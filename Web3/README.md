@@ -1,14 +1,14 @@
 # Web3 · Quantumult X 彩色图标
 
-长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。已有方形图标时，更新图标库后重新选一次对应图标。
+长按自定义策略组 → 图标 → ＋，粘贴下列任一链接。选用总库或分类库即可。币安提供透明大图标和黑色圆底两个版本。更新图标库后，搜索「币安」即可选择。
 
-- [交易所（30）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/exchanges.json)
+- [交易所（31）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/exchanges.json)
 - [钱包（55）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/wallets.json)
 - [加密货币（1835）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/tokens.json)
 - [公链（214）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/networks.json)
-- [全部（2134）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/all.json)
+- [全部（2135）](https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Web3/all.json)
 
-图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 圆形 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。
+图标来自 [web3icons](https://github.com/0xa3k5/web3icons) @web3icons/core 4.1.1，108 × 108 PNG，四角透明。单色和半透明图标使用深蓝色衬底。商标属于各自权利人。
 
 MIT License
 
