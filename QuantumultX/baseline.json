@@ -1,0 +1,140 @@
+{
+  "source": "https://ddgksf2013.top/Profile/QuantumultX.conf",
+  "version": "V274",
+  "filter_remote": [
+    [
+      "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list",
+      false
+    ],
+    [
+      "https://raw.githubusercontent.com/ddgksf2013/Filter/master/GoogleVoice.list",
+      true
+    ],
+    [
+      "https://ddgksf2013.top/filter/Ai.yaml",
+      true
+    ],
+    [
+      "https://ddgksf2013.top/filter/Github.list",
+      true
+    ],
+    [
+      "https://ddgksf2013.top/filter/Spotify.list",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Streaming.list",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/ddgksf2013/Filter/master/StreamingSE.list",
+      true
+    ],
+    [
+      "https://ddgksf2013.top/filter/Apple.list",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list",
+      true
+    ]
+  ],
+  "rewrite_remote": [
+    [
+      "https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf",
+      false
+    ],
+    [
+      "https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/rewrite/StartUpAds.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/CaiYunAds.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/scripts/zhihu.ads.js",
+      true
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/YoutubeAds.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/rewrite/WeiboEnhanced.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/AmapAds.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/NeteaseAds.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/Html/Q-Search.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/Html/Douban.conf",
+      false
+    ],
+    [
+      "https://github.com/ddgksf2013/Rewrite/raw/master/Html/General.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/scripts/bdpan.ads.js",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf",
+      false
+    ],
+    [
+      "https://ddgksf2013.top/scripts/bdpan.unlock.js",
+      true
+    ],
+    [
+      "https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.quanx.conf",
+      false
+    ]
+  ],
+  "checksums": {
+    "filter_remote": "38d51ff51b9361b3938d9c8a082c470440eea96d7bb04555b4157e9cbf2dc09a",
+    "rewrite_remote": "0f946456fcbb806e2f010c83408d62c1dafc2ee58af0795e88da6ff778ea4199",
+    "general": "b8b8f1e59aec05989b8097cd30cea61e8d64511a343ceac23f2f2111d9e38598",
+    "dns": "202b435e5763ebf96b1bd0948abb70942436d6963fbe9453b8171506e420640a",
+    "policy": "d9526401b6b8307c110b929942ead124ccee94fd6fd48a4c68817b3d4b368c64",
+    "filter_local": "b03e3d70ab566c649a9e489260ad48dffa7b7ae06e06b3fa1c5dbe109d6d33ee",
+    "rewrite_local": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mitm": "f65baa43b25e7963396b1cbac3baf66301ef8ac95975610ee8eb13d57c31d973",
+    "task_local": "9bfcfed91fba714337d60df12e5c78e47b570b9995df8fed63809ae741f6d780",
+    "http_backend": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

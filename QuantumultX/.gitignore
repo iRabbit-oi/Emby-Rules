@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!watch.py
+!merge.py
+!test_sync.py
+!baseline.json
+!fixes.json
