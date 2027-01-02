@@ -1,9 +1,9 @@
 {
-  "name": "美日节点",
+  "name": "美日节点 · 108",
   "icons": [
     {
-      "name": "US-JP.png",
-      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/refs/heads/main/Icons/US-JP.png"
+      "name": "USJP108.png",
+      "url": "https://raw.githubusercontent.com/iRabbit-oi/Emby-Rules/main/Icons/USJP108.png"
     }
   ]
 }
