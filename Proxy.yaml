@@ -1,3 +1,4 @@
 # OpenClash 自定义代理（classical）。首条为占位规则，添加域名时请同步更新 Proxy.list。
 payload:
   - 'DOMAIN,proxy.invalid'
+  - 'DOMAIN,ncdn1.sntp.uk'

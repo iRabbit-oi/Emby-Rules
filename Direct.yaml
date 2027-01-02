@@ -1,3 +1,4 @@
 # OpenClash 自定义直连（classical）。添加域名时请同步更新 Direct.list。
 payload:
   - 'DOMAIN-SUFFIX,ddgksf2013.top'
+  - 'DOMAIN,cw.gosntp.com'
