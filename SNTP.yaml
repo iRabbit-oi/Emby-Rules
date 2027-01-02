@@ -1,0 +1,13 @@
+# SNTP · OpenClash / Mihomo (classical)
+# 大陆使用时，请在主配置的 SNTP 规则集之前将 lite.cn2gias.uk 单独指向代理组。
+payload:
+  # Premium
+  - 'DOMAIN-SUFFIX,pe.cn2gias.uk'
+  - 'DOMAIN-SUFFIX,pre.cn2gias.uk'
+  - 'DOMAIN-SUFFIX,precdns.cn2gias.uk'
+  # Standard
+  - 'DOMAIN-SUFFIX,std.cn2gias.uk'
+  - 'DOMAIN-SUFFIX,s2.array2026.cc'
+  - 'DOMAIN-SUFFIX,s3.array2026.com'
+  # Lite（禁止中国大陆直连）
+  - 'DOMAIN-SUFFIX,lite.cn2gias.uk'

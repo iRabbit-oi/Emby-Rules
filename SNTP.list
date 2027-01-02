@@ -1,0 +1,15 @@
+# SNTP · Quantumult X
+# 先创建「SNTP节点」策略组。关闭本资源的「策略偏好」，让 Lite 单独走代理。
+
+# Premium
+host-suffix,pe.cn2gias.uk,SNTP节点
+host-suffix,pre.cn2gias.uk,SNTP节点
+host-suffix,precdns.cn2gias.uk,SNTP节点
+
+# Standard
+host-suffix,std.cn2gias.uk,SNTP节点
+host-suffix,s2.array2026.cc,SNTP节点
+host-suffix,s3.array2026.com,SNTP节点
+
+# Lite（禁止中国大陆直连）
+host-suffix,lite.cn2gias.uk,proxy
