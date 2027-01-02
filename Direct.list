@@ -1,3 +1,5 @@
 # Quantumult X 自定义直连。添加域名时请同步更新 Direct.yaml。
 host-suffix,ddgksf2013.top,direct
 host,cw.gosntp.com,direct
+host-suffix,emby.0251107.xyz,direct
+host-suffix,e.0251108.xyz,direct
